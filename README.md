@@ -1,2 +1,2 @@
-# three-finger-hand-sdk
-三指灵巧手SDK仓库
+# twindex-3f-plus-sdk
+三指灵巧手(大手）SDK仓库
